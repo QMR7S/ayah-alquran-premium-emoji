@@ -1,0 +1,25 @@
+{
+  "name": "Ayah Al-Quran Premium V2 corrected review build",
+  "total_files": 190,
+  "format": "WEBP",
+  "dimensions": [
+    100,
+    100
+  ],
+  "section_targets": {
+    "Quran": 35,
+    "Adhkar": 25,
+    "Dua": 25,
+    "Prayer_Worship": 30,
+    "Recitation_Audio": 20,
+    "Favorites_Save": 15,
+    "Time_Events": 20,
+    "Tools_Services": 20
+  },
+  "section_distribution_status": "not_yet_semantically_verified",
+  "exact_duplicate_groups": [],
+  "dhash_near_duplicate_candidates_le_5": [],
+  "latest_replacement": "166_islamic_charity_water_well.webp",
+  "status": "review_only_not_uploaded",
+  "caveat": "Perceptual hash screening cannot certify semantic uniqueness; section assignment and emoji mapping require human review."
+}
