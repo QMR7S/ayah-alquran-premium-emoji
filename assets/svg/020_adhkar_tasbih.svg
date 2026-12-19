@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+<circle cx="50" cy="50" r="45" fill="#F5EBDD" stroke="#D8CBB2" stroke-width="2"/>
+<circle cx="50" cy="50" r="39" fill="none" stroke="#E4D7BF" stroke-width="1.2"/>
+<g><path stroke="#28664E" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M24 50 C24 20 76 20 76 50 C76 80 24 80 24 50Z"/><circle cx="79.0" cy="50.0" r="4.5" fill="#28664E"/><circle cx="75.1" cy="64.5" r="4.5" fill="#28664E"/><circle cx="64.5" cy="75.1" r="4.5" fill="#28664E"/><circle cx="50.0" cy="79.0" r="4.5" fill="#28664E"/><circle cx="35.5" cy="75.1" r="4.5" fill="#28664E"/><circle cx="24.9" cy="64.5" r="4.5" fill="#28664E"/><circle cx="21.0" cy="50.0" r="4.5" fill="#28664E"/><circle cx="24.9" cy="35.5" r="4.5" fill="#28664E"/><circle cx="35.5" cy="24.9" r="4.5" fill="#28664E"/><circle cx="50.0" cy="21.0" r="4.5" fill="#28664E"/><circle cx="64.5" cy="24.9" r="4.5" fill="#28664E"/><circle cx="75.1" cy="35.5" r="4.5" fill="#28664E"/></g>
+<circle cx="79" cy="20" r="3" fill="#28664E" opacity=".85"/>
+<path d="M18 20l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#95600F" opacity=".65"/>
+</svg>

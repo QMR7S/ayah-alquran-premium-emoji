@@ -1,0 +1,1712 @@
+[
+  {
+    "index": 1,
+    "category": "quran",
+    "category_ar": "القرآن الكريم",
+    "name": "quran_book",
+    "file": "assets/webp/001_quran_quran_book.webp",
+    "source_svg": "assets/svg/001_quran_quran_book.svg",
+    "suggested_emoji": "📖"
+  },
+  {
+    "index": 2,
+    "category": "quran",
+    "category_ar": "القرآن الكريم",
+    "name": "open_mushaf",
+    "file": "assets/webp/002_quran_open_mushaf.webp",
+    "source_svg": "assets/svg/002_quran_open_mushaf.svg",
+    "suggested_emoji": "📖"
+  },
+  {
+    "index": 3,
+    "category": "quran",
+    "category_ar": "القرآن الكريم",
+    "name": "closed_mushaf",
+    "file": "assets/webp/003_quran_closed_mushaf.webp",
+    "source_svg": "assets/svg/003_quran_closed_mushaf.svg",
+    "suggested_emoji": "📖"
+  },
+  {
+    "index": 4,
+    "category": "quran",
+    "category_ar": "القرآن الكريم",
+    "name": "surah",
+    "file": "assets/webp/004_quran_surah.webp",
+    "source_svg": "assets/svg/004_quran_surah.svg",
+    "suggested_emoji": "📖"
+  },
+  {
+    "index": 5,
+    "category": "quran",
+    "category_ar": "القرآن الكريم",
+    "name": "ayah",
+    "file": "assets/webp/005_quran_ayah.webp",
+    "source_svg": "assets/svg/005_quran_ayah.svg",
+    "suggested_emoji": "📖"
+  },
+  {
+    "index": 6,
+    "category": "quran",
+    "category_ar": "القرآن الكريم",
+    "name": "juz",
+    "file": "assets/webp/006_quran_juz.webp",
+    "source_svg": "assets/svg/006_quran_juz.svg",
+    "suggested_emoji": "📖"
+  },
+  {
+    "index": 7,
+    "category": "quran",
+    "category_ar": "القرآن الكريم",
+    "name": "hizb",
+    "file": "assets/webp/007_quran_hizb.webp",
+    "source_svg": "assets/svg/007_quran_hizb.svg",
+    "suggested_emoji": "📖"
+  },
+  {
+    "index": 8,
+    "category": "quran",
+    "category_ar": "القرآن الكريم",
+    "name": "page",
+    "file": "assets/webp/008_quran_page.webp",
+    "source_svg": "assets/svg/008_quran_page.svg",
+    "suggested_emoji": "📖"
+  },
+  {
+    "index": 9,
+    "category": "quran",
+    "category_ar": "القرآن الكريم",
+    "name": "bookmark",
+    "file": "assets/webp/009_quran_bookmark.webp",
+    "source_svg": "assets/svg/009_quran_bookmark.svg",
+    "suggested_emoji": "📖"
+  },
+  {
+    "index": 10,
+    "category": "quran",
+    "category_ar": "القرآن الكريم",
+    "name": "reading",
+    "file": "assets/webp/010_quran_reading.webp",
+    "source_svg": "assets/svg/010_quran_reading.svg",
+    "suggested_emoji": "📖"
+  },
+  {
+    "index": 11,
+    "category": "quran",
+    "category_ar": "القرآن الكريم",
+    "name": "recitation",
+    "file": "assets/webp/011_quran_recitation.webp",
+    "source_svg": "assets/svg/011_quran_recitation.svg",
+    "suggested_emoji": "📖"
+  },
+  {
+    "index": 12,
+    "category": "quran",
+    "category_ar": "القرآن الكريم",
+    "name": "tajweed",
+    "file": "assets/webp/012_quran_tajweed.webp",
+    "source_svg": "assets/svg/012_quran_tajweed.svg",
+    "suggested_emoji": "📖"
+  },
+  {
+    "index": 13,
+    "category": "quran",
+    "category_ar": "القرآن الكريم",
+    "name": "calligraphy",
+    "file": "assets/webp/013_quran_calligraphy.webp",
+    "source_svg": "assets/svg/013_quran_calligraphy.svg",
+    "suggested_emoji": "📖"
+  },
+  {
+    "index": 14,
+    "category": "quran",
+    "category_ar": "القرآن الكريم",
+    "name": "ink_pen",
+    "file": "assets/webp/014_quran_ink_pen.webp",
+    "source_svg": "assets/svg/014_quran_ink_pen.svg",
+    "suggested_emoji": "📖"
+  },
+  {
+    "index": 15,
+    "category": "quran",
+    "category_ar": "القرآن الكريم",
+    "name": "lamp",
+    "file": "assets/webp/015_quran_lamp.webp",
+    "source_svg": "assets/svg/015_quran_lamp.svg",
+    "suggested_emoji": "📖"
+  },
+  {
+    "index": 16,
+    "category": "quran",
+    "category_ar": "القرآن الكريم",
+    "name": "light",
+    "file": "assets/webp/016_quran_light.webp",
+    "source_svg": "assets/svg/016_quran_light.svg",
+    "suggested_emoji": "📖"
+  },
+  {
+    "index": 17,
+    "category": "quran",
+    "category_ar": "القرآن الكريم",
+    "name": "guidance",
+    "file": "assets/webp/017_quran_guidance.webp",
+    "source_svg": "assets/svg/017_quran_guidance.svg",
+    "suggested_emoji": "📖"
+  },
+  {
+    "index": 18,
+    "category": "quran",
+    "category_ar": "القرآن الكريم",
+    "name": "knowledge",
+    "file": "assets/webp/018_quran_knowledge.webp",
+    "source_svg": "assets/svg/018_quran_knowledge.svg",
+    "suggested_emoji": "📖"
+  },
+  {
+    "index": 19,
+    "category": "quran",
+    "category_ar": "القرآن الكريم",
+    "name": "completion",
+    "file": "assets/webp/019_quran_completion.webp",
+    "source_svg": "assets/svg/019_quran_completion.svg",
+    "suggested_emoji": "📖"
+  },
+  {
+    "index": 20,
+    "category": "adhkar",
+    "category_ar": "الأذكار والتسبيح",
+    "name": "tasbih",
+    "file": "assets/webp/020_adhkar_tasbih.webp",
+    "source_svg": "assets/svg/020_adhkar_tasbih.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 21,
+    "category": "adhkar",
+    "category_ar": "الأذكار والتسبيح",
+    "name": "beads",
+    "file": "assets/webp/021_adhkar_beads.webp",
+    "source_svg": "assets/svg/021_adhkar_beads.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 22,
+    "category": "adhkar",
+    "category_ar": "الأذكار والتسبيح",
+    "name": "dhikr",
+    "file": "assets/webp/022_adhkar_dhikr.webp",
+    "source_svg": "assets/svg/022_adhkar_dhikr.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 23,
+    "category": "adhkar",
+    "category_ar": "الأذكار والتسبيح",
+    "name": "counter",
+    "file": "assets/webp/023_adhkar_counter.webp",
+    "source_svg": "assets/svg/023_adhkar_counter.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 24,
+    "category": "adhkar",
+    "category_ar": "الأذكار والتسبيح",
+    "name": "morning",
+    "file": "assets/webp/024_adhkar_morning.webp",
+    "source_svg": "assets/svg/024_adhkar_morning.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 25,
+    "category": "adhkar",
+    "category_ar": "الأذكار والتسبيح",
+    "name": "evening",
+    "file": "assets/webp/025_adhkar_evening.webp",
+    "source_svg": "assets/svg/025_adhkar_evening.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 26,
+    "category": "adhkar",
+    "category_ar": "الأذكار والتسبيح",
+    "name": "sleep",
+    "file": "assets/webp/026_adhkar_sleep.webp",
+    "source_svg": "assets/svg/026_adhkar_sleep.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 27,
+    "category": "adhkar",
+    "category_ar": "الأذكار والتسبيح",
+    "name": "wake",
+    "file": "assets/webp/027_adhkar_wake.webp",
+    "source_svg": "assets/svg/027_adhkar_wake.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 28,
+    "category": "adhkar",
+    "category_ar": "الأذكار والتسبيح",
+    "name": "forgiveness",
+    "file": "assets/webp/028_adhkar_forgiveness.webp",
+    "source_svg": "assets/svg/028_adhkar_forgiveness.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 29,
+    "category": "adhkar",
+    "category_ar": "الأذكار والتسبيح",
+    "name": "praise",
+    "file": "assets/webp/029_adhkar_praise.webp",
+    "source_svg": "assets/svg/029_adhkar_praise.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 30,
+    "category": "adhkar",
+    "category_ar": "الأذكار والتسبيح",
+    "name": "gratitude",
+    "file": "assets/webp/030_adhkar_gratitude.webp",
+    "source_svg": "assets/svg/030_adhkar_gratitude.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 31,
+    "category": "adhkar",
+    "category_ar": "الأذكار والتسبيح",
+    "name": "salawat",
+    "file": "assets/webp/031_adhkar_salawat.webp",
+    "source_svg": "assets/svg/031_adhkar_salawat.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 32,
+    "category": "adhkar",
+    "category_ar": "الأذكار والتسبيح",
+    "name": "protection",
+    "file": "assets/webp/032_adhkar_protection.webp",
+    "source_svg": "assets/svg/032_adhkar_protection.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 33,
+    "category": "adhkar",
+    "category_ar": "الأذكار والتسبيح",
+    "name": "dua_card",
+    "file": "assets/webp/033_adhkar_dua_card.webp",
+    "source_svg": "assets/svg/033_adhkar_dua_card.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 34,
+    "category": "adhkar",
+    "category_ar": "الأذكار والتسبيح",
+    "name": "heart_dhikr",
+    "file": "assets/webp/034_adhkar_heart_dhikr.webp",
+    "source_svg": "assets/svg/034_adhkar_heart_dhikr.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 35,
+    "category": "adhkar",
+    "category_ar": "الأذكار والتسبيح",
+    "name": "star_dhikr",
+    "file": "assets/webp/035_adhkar_star_dhikr.webp",
+    "source_svg": "assets/svg/035_adhkar_star_dhikr.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 36,
+    "category": "adhkar",
+    "category_ar": "الأذكار والتسبيح",
+    "name": "moon_dhikr",
+    "file": "assets/webp/036_adhkar_moon_dhikr.webp",
+    "source_svg": "assets/svg/036_adhkar_moon_dhikr.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 37,
+    "category": "adhkar",
+    "category_ar": "الأذكار والتسبيح",
+    "name": "sun_dhikr",
+    "file": "assets/webp/037_adhkar_sun_dhikr.webp",
+    "source_svg": "assets/svg/037_adhkar_sun_dhikr.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 38,
+    "category": "adhkar",
+    "category_ar": "الأذكار والتسبيح",
+    "name": "daily_wird",
+    "file": "assets/webp/038_adhkar_daily_wird.webp",
+    "source_svg": "assets/svg/038_adhkar_daily_wird.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 39,
+    "category": "dua",
+    "category_ar": "الدعاء",
+    "name": "dua_hands",
+    "file": "assets/webp/039_dua_dua_hands.webp",
+    "source_svg": "assets/svg/039_dua_dua_hands.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 40,
+    "category": "dua",
+    "category_ar": "الدعاء",
+    "name": "prayer_hands",
+    "file": "assets/webp/040_dua_prayer_hands.webp",
+    "source_svg": "assets/svg/040_dua_prayer_hands.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 41,
+    "category": "dua",
+    "category_ar": "الدعاء",
+    "name": "raised_hands",
+    "file": "assets/webp/041_dua_raised_hands.webp",
+    "source_svg": "assets/svg/041_dua_raised_hands.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 42,
+    "category": "dua",
+    "category_ar": "الدعاء",
+    "name": "amin",
+    "file": "assets/webp/042_dua_amin.webp",
+    "source_svg": "assets/svg/042_dua_amin.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 43,
+    "category": "dua",
+    "category_ar": "الدعاء",
+    "name": "hope",
+    "file": "assets/webp/043_dua_hope.webp",
+    "source_svg": "assets/svg/043_dua_hope.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 44,
+    "category": "dua",
+    "category_ar": "الدعاء",
+    "name": "mercy",
+    "file": "assets/webp/044_dua_mercy.webp",
+    "source_svg": "assets/svg/044_dua_mercy.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 45,
+    "category": "dua",
+    "category_ar": "الدعاء",
+    "name": "rain_dua",
+    "file": "assets/webp/045_dua_rain_dua.webp",
+    "source_svg": "assets/svg/045_dua_rain_dua.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 46,
+    "category": "dua",
+    "category_ar": "الدعاء",
+    "name": "healing",
+    "file": "assets/webp/046_dua_healing.webp",
+    "source_svg": "assets/svg/046_dua_healing.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 47,
+    "category": "dua",
+    "category_ar": "الدعاء",
+    "name": "parents",
+    "file": "assets/webp/047_dua_parents.webp",
+    "source_svg": "assets/svg/047_dua_parents.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 48,
+    "category": "dua",
+    "category_ar": "الدعاء",
+    "name": "travel",
+    "file": "assets/webp/048_dua_travel.webp",
+    "source_svg": "assets/svg/048_dua_travel.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 49,
+    "category": "dua",
+    "category_ar": "الدعاء",
+    "name": "knowledge_dua",
+    "file": "assets/webp/049_dua_knowledge_dua.webp",
+    "source_svg": "assets/svg/049_dua_knowledge_dua.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 50,
+    "category": "dua",
+    "category_ar": "الدعاء",
+    "name": "provision",
+    "file": "assets/webp/050_dua_provision.webp",
+    "source_svg": "assets/svg/050_dua_provision.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 51,
+    "category": "dua",
+    "category_ar": "الدعاء",
+    "name": "patience",
+    "file": "assets/webp/051_dua_patience.webp",
+    "source_svg": "assets/svg/051_dua_patience.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 52,
+    "category": "dua",
+    "category_ar": "الدعاء",
+    "name": "relief",
+    "file": "assets/webp/052_dua_relief.webp",
+    "source_svg": "assets/svg/052_dua_relief.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 53,
+    "category": "dua",
+    "category_ar": "الدعاء",
+    "name": "sujood_dua",
+    "file": "assets/webp/053_dua_sujood_dua.webp",
+    "source_svg": "assets/svg/053_dua_sujood_dua.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 54,
+    "category": "dua",
+    "category_ar": "الدعاء",
+    "name": "forgive_me",
+    "file": "assets/webp/054_dua_forgive_me.webp",
+    "source_svg": "assets/svg/054_dua_forgive_me.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 55,
+    "category": "dua",
+    "category_ar": "الدعاء",
+    "name": "blessing",
+    "file": "assets/webp/055_dua_blessing.webp",
+    "source_svg": "assets/svg/055_dua_blessing.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 56,
+    "category": "dua",
+    "category_ar": "الدعاء",
+    "name": "family_dua",
+    "file": "assets/webp/056_dua_family_dua.webp",
+    "source_svg": "assets/svg/056_dua_family_dua.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 57,
+    "category": "dua",
+    "category_ar": "الدعاء",
+    "name": "mosque_dua",
+    "file": "assets/webp/057_dua_mosque_dua.webp",
+    "source_svg": "assets/svg/057_dua_mosque_dua.svg",
+    "suggested_emoji": "🤲"
+  },
+  {
+    "index": 58,
+    "category": "prayer",
+    "category_ar": "الصلاة",
+    "name": "prayer_mat",
+    "file": "assets/webp/058_prayer_prayer_mat.webp",
+    "source_svg": "assets/svg/058_prayer_prayer_mat.svg",
+    "suggested_emoji": "🕌"
+  },
+  {
+    "index": 59,
+    "category": "prayer",
+    "category_ar": "الصلاة",
+    "name": "sajjadah",
+    "file": "assets/webp/059_prayer_sajjadah.webp",
+    "source_svg": "assets/svg/059_prayer_sajjadah.svg",
+    "suggested_emoji": "🕌"
+  },
+  {
+    "index": 60,
+    "category": "prayer",
+    "category_ar": "الصلاة",
+    "name": "qibla",
+    "file": "assets/webp/060_prayer_qibla.webp",
+    "source_svg": "assets/svg/060_prayer_qibla.svg",
+    "suggested_emoji": "🕌"
+  },
+  {
+    "index": 61,
+    "category": "prayer",
+    "category_ar": "الصلاة",
+    "name": "kaaba",
+    "file": "assets/webp/061_prayer_kaaba.webp",
+    "source_svg": "assets/svg/061_prayer_kaaba.svg",
+    "suggested_emoji": "🕌"
+  },
+  {
+    "index": 62,
+    "category": "prayer",
+    "category_ar": "الصلاة",
+    "name": "mosque",
+    "file": "assets/webp/062_prayer_mosque.webp",
+    "source_svg": "assets/svg/062_prayer_mosque.svg",
+    "suggested_emoji": "🕌"
+  },
+  {
+    "index": 63,
+    "category": "prayer",
+    "category_ar": "الصلاة",
+    "name": "minaret",
+    "file": "assets/webp/063_prayer_minaret.webp",
+    "source_svg": "assets/svg/063_prayer_minaret.svg",
+    "suggested_emoji": "🕌"
+  },
+  {
+    "index": 64,
+    "category": "prayer",
+    "category_ar": "الصلاة",
+    "name": "adhan",
+    "file": "assets/webp/064_prayer_adhan.webp",
+    "source_svg": "assets/svg/064_prayer_adhan.svg",
+    "suggested_emoji": "🕌"
+  },
+  {
+    "index": 65,
+    "category": "prayer",
+    "category_ar": "الصلاة",
+    "name": "fajr",
+    "file": "assets/webp/065_prayer_fajr.webp",
+    "source_svg": "assets/svg/065_prayer_fajr.svg",
+    "suggested_emoji": "🕌"
+  },
+  {
+    "index": 66,
+    "category": "prayer",
+    "category_ar": "الصلاة",
+    "name": "dhuhr",
+    "file": "assets/webp/066_prayer_dhuhr.webp",
+    "source_svg": "assets/svg/066_prayer_dhuhr.svg",
+    "suggested_emoji": "🕌"
+  },
+  {
+    "index": 67,
+    "category": "prayer",
+    "category_ar": "الصلاة",
+    "name": "asr",
+    "file": "assets/webp/067_prayer_asr.webp",
+    "source_svg": "assets/svg/067_prayer_asr.svg",
+    "suggested_emoji": "🕌"
+  },
+  {
+    "index": 68,
+    "category": "prayer",
+    "category_ar": "الصلاة",
+    "name": "maghrib",
+    "file": "assets/webp/068_prayer_maghrib.webp",
+    "source_svg": "assets/svg/068_prayer_maghrib.svg",
+    "suggested_emoji": "🕌"
+  },
+  {
+    "index": 69,
+    "category": "prayer",
+    "category_ar": "الصلاة",
+    "name": "isha",
+    "file": "assets/webp/069_prayer_isha.webp",
+    "source_svg": "assets/svg/069_prayer_isha.svg",
+    "suggested_emoji": "🕌"
+  },
+  {
+    "index": 70,
+    "category": "prayer",
+    "category_ar": "الصلاة",
+    "name": "ruku",
+    "file": "assets/webp/070_prayer_ruku.webp",
+    "source_svg": "assets/svg/070_prayer_ruku.svg",
+    "suggested_emoji": "🕌"
+  },
+  {
+    "index": 71,
+    "category": "prayer",
+    "category_ar": "الصلاة",
+    "name": "sujood",
+    "file": "assets/webp/071_prayer_sujood.webp",
+    "source_svg": "assets/svg/071_prayer_sujood.svg",
+    "suggested_emoji": "🕌"
+  },
+  {
+    "index": 72,
+    "category": "prayer",
+    "category_ar": "الصلاة",
+    "name": "wudu",
+    "file": "assets/webp/072_prayer_wudu.webp",
+    "source_svg": "assets/svg/072_prayer_wudu.svg",
+    "suggested_emoji": "🕌"
+  },
+  {
+    "index": 73,
+    "category": "prayer",
+    "category_ar": "الصلاة",
+    "name": "water_drop",
+    "file": "assets/webp/073_prayer_water_drop.webp",
+    "source_svg": "assets/svg/073_prayer_water_drop.svg",
+    "suggested_emoji": "🕌"
+  },
+  {
+    "index": 74,
+    "category": "prayer",
+    "category_ar": "الصلاة",
+    "name": "prayer_beads",
+    "file": "assets/webp/074_prayer_prayer_beads.webp",
+    "source_svg": "assets/svg/074_prayer_prayer_beads.svg",
+    "suggested_emoji": "🕌"
+  },
+  {
+    "index": 75,
+    "category": "prayer",
+    "category_ar": "الصلاة",
+    "name": "rakaa",
+    "file": "assets/webp/075_prayer_rakaa.webp",
+    "source_svg": "assets/svg/075_prayer_rakaa.svg",
+    "suggested_emoji": "🕌"
+  },
+  {
+    "index": 76,
+    "category": "prayer",
+    "category_ar": "الصلاة",
+    "name": "prayer_time",
+    "file": "assets/webp/076_prayer_prayer_time.webp",
+    "source_svg": "assets/svg/076_prayer_prayer_time.svg",
+    "suggested_emoji": "🕌"
+  },
+  {
+    "index": 77,
+    "category": "navigation",
+    "category_ar": "التنقل والواجهة",
+    "name": "home",
+    "file": "assets/webp/077_navigation_home.webp",
+    "source_svg": "assets/svg/077_navigation_home.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 78,
+    "category": "navigation",
+    "category_ar": "التنقل والواجهة",
+    "name": "grid",
+    "file": "assets/webp/078_navigation_grid.webp",
+    "source_svg": "assets/svg/078_navigation_grid.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 79,
+    "category": "navigation",
+    "category_ar": "التنقل والواجهة",
+    "name": "menu",
+    "file": "assets/webp/079_navigation_menu.webp",
+    "source_svg": "assets/svg/079_navigation_menu.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 80,
+    "category": "navigation",
+    "category_ar": "التنقل والواجهة",
+    "name": "search",
+    "file": "assets/webp/080_navigation_search.webp",
+    "source_svg": "assets/svg/080_navigation_search.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 81,
+    "category": "navigation",
+    "category_ar": "التنقل والواجهة",
+    "name": "settings",
+    "file": "assets/webp/081_navigation_settings.webp",
+    "source_svg": "assets/svg/081_navigation_settings.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 82,
+    "category": "navigation",
+    "category_ar": "التنقل والواجهة",
+    "name": "back",
+    "file": "assets/webp/082_navigation_back.webp",
+    "source_svg": "assets/svg/082_navigation_back.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 83,
+    "category": "navigation",
+    "category_ar": "التنقل والواجهة",
+    "name": "forward",
+    "file": "assets/webp/083_navigation_forward.webp",
+    "source_svg": "assets/svg/083_navigation_forward.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 84,
+    "category": "navigation",
+    "category_ar": "التنقل والواجهة",
+    "name": "close",
+    "file": "assets/webp/084_navigation_close.webp",
+    "source_svg": "assets/svg/084_navigation_close.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 85,
+    "category": "navigation",
+    "category_ar": "التنقل والواجهة",
+    "name": "check",
+    "file": "assets/webp/085_navigation_check.webp",
+    "source_svg": "assets/svg/085_navigation_check.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 86,
+    "category": "navigation",
+    "category_ar": "التنقل والواجهة",
+    "name": "plus",
+    "file": "assets/webp/086_navigation_plus.webp",
+    "source_svg": "assets/svg/086_navigation_plus.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 87,
+    "category": "navigation",
+    "category_ar": "التنقل والواجهة",
+    "name": "minus",
+    "file": "assets/webp/087_navigation_minus.webp",
+    "source_svg": "assets/svg/087_navigation_minus.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 88,
+    "category": "navigation",
+    "category_ar": "التنقل والواجهة",
+    "name": "edit",
+    "file": "assets/webp/088_navigation_edit.webp",
+    "source_svg": "assets/svg/088_navigation_edit.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 89,
+    "category": "navigation",
+    "category_ar": "التنقل والواجهة",
+    "name": "share",
+    "file": "assets/webp/089_navigation_share.webp",
+    "source_svg": "assets/svg/089_navigation_share.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 90,
+    "category": "navigation",
+    "category_ar": "التنقل والواجهة",
+    "name": "copy",
+    "file": "assets/webp/090_navigation_copy.webp",
+    "source_svg": "assets/svg/090_navigation_copy.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 91,
+    "category": "navigation",
+    "category_ar": "التنقل والواجهة",
+    "name": "download",
+    "file": "assets/webp/091_navigation_download.webp",
+    "source_svg": "assets/svg/091_navigation_download.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 92,
+    "category": "navigation",
+    "category_ar": "التنقل والواجهة",
+    "name": "upload",
+    "file": "assets/webp/092_navigation_upload.webp",
+    "source_svg": "assets/svg/092_navigation_upload.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 93,
+    "category": "navigation",
+    "category_ar": "التنقل والواجهة",
+    "name": "refresh",
+    "file": "assets/webp/093_navigation_refresh.webp",
+    "source_svg": "assets/svg/093_navigation_refresh.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 94,
+    "category": "navigation",
+    "category_ar": "التنقل والواجهة",
+    "name": "link",
+    "file": "assets/webp/094_navigation_link.webp",
+    "source_svg": "assets/svg/094_navigation_link.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 95,
+    "category": "navigation",
+    "category_ar": "التنقل والواجهة",
+    "name": "info",
+    "file": "assets/webp/095_navigation_info.webp",
+    "source_svg": "assets/svg/095_navigation_info.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 96,
+    "category": "audio",
+    "category_ar": "الاستماع والتلاوة",
+    "name": "play",
+    "file": "assets/webp/096_audio_play.webp",
+    "source_svg": "assets/svg/096_audio_play.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 97,
+    "category": "audio",
+    "category_ar": "الاستماع والتلاوة",
+    "name": "pause",
+    "file": "assets/webp/097_audio_pause.webp",
+    "source_svg": "assets/svg/097_audio_pause.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 98,
+    "category": "audio",
+    "category_ar": "الاستماع والتلاوة",
+    "name": "stop",
+    "file": "assets/webp/098_audio_stop.webp",
+    "source_svg": "assets/svg/098_audio_stop.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 99,
+    "category": "audio",
+    "category_ar": "الاستماع والتلاوة",
+    "name": "next",
+    "file": "assets/webp/099_audio_next.webp",
+    "source_svg": "assets/svg/099_audio_next.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 100,
+    "category": "audio",
+    "category_ar": "الاستماع والتلاوة",
+    "name": "previous",
+    "file": "assets/webp/100_audio_previous.webp",
+    "source_svg": "assets/svg/100_audio_previous.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 101,
+    "category": "audio",
+    "category_ar": "الاستماع والتلاوة",
+    "name": "headphones",
+    "file": "assets/webp/101_audio_headphones.webp",
+    "source_svg": "assets/svg/101_audio_headphones.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 102,
+    "category": "audio",
+    "category_ar": "الاستماع والتلاوة",
+    "name": "speaker",
+    "file": "assets/webp/102_audio_speaker.webp",
+    "source_svg": "assets/svg/102_audio_speaker.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 103,
+    "category": "audio",
+    "category_ar": "الاستماع والتلاوة",
+    "name": "volume",
+    "file": "assets/webp/103_audio_volume.webp",
+    "source_svg": "assets/svg/103_audio_volume.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 104,
+    "category": "audio",
+    "category_ar": "الاستماع والتلاوة",
+    "name": "microphone",
+    "file": "assets/webp/104_audio_microphone.webp",
+    "source_svg": "assets/svg/104_audio_microphone.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 105,
+    "category": "audio",
+    "category_ar": "الاستماع والتلاوة",
+    "name": "reciter",
+    "file": "assets/webp/105_audio_reciter.webp",
+    "source_svg": "assets/svg/105_audio_reciter.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 106,
+    "category": "audio",
+    "category_ar": "الاستماع والتلاوة",
+    "name": "audio_book",
+    "file": "assets/webp/106_audio_audio_book.webp",
+    "source_svg": "assets/svg/106_audio_audio_book.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 107,
+    "category": "audio",
+    "category_ar": "الاستماع والتلاوة",
+    "name": "repeat",
+    "file": "assets/webp/107_audio_repeat.webp",
+    "source_svg": "assets/svg/107_audio_repeat.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 108,
+    "category": "audio",
+    "category_ar": "الاستماع والتلاوة",
+    "name": "shuffle",
+    "file": "assets/webp/108_audio_shuffle.webp",
+    "source_svg": "assets/svg/108_audio_shuffle.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 109,
+    "category": "audio",
+    "category_ar": "الاستماع والتلاوة",
+    "name": "playlist",
+    "file": "assets/webp/109_audio_playlist.webp",
+    "source_svg": "assets/svg/109_audio_playlist.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 110,
+    "category": "audio",
+    "category_ar": "الاستماع والتلاوة",
+    "name": "sound_wave",
+    "file": "assets/webp/110_audio_sound_wave.webp",
+    "source_svg": "assets/svg/110_audio_sound_wave.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 111,
+    "category": "audio",
+    "category_ar": "الاستماع والتلاوة",
+    "name": "listen",
+    "file": "assets/webp/111_audio_listen.webp",
+    "source_svg": "assets/svg/111_audio_listen.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 112,
+    "category": "audio",
+    "category_ar": "الاستماع والتلاوة",
+    "name": "record",
+    "file": "assets/webp/112_audio_record.webp",
+    "source_svg": "assets/svg/112_audio_record.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 113,
+    "category": "audio",
+    "category_ar": "الاستماع والتلاوة",
+    "name": "mute",
+    "file": "assets/webp/113_audio_mute.webp",
+    "source_svg": "assets/svg/113_audio_mute.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 114,
+    "category": "audio",
+    "category_ar": "الاستماع والتلاوة",
+    "name": "speed",
+    "file": "assets/webp/114_audio_speed.webp",
+    "source_svg": "assets/svg/114_audio_speed.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 115,
+    "category": "favorites",
+    "category_ar": "المفضلة والعلامات",
+    "name": "star",
+    "file": "assets/webp/115_favorites_star.webp",
+    "source_svg": "assets/svg/115_favorites_star.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 116,
+    "category": "favorites",
+    "category_ar": "المفضلة والعلامات",
+    "name": "favorite",
+    "file": "assets/webp/116_favorites_favorite.webp",
+    "source_svg": "assets/svg/116_favorites_favorite.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 117,
+    "category": "favorites",
+    "category_ar": "المفضلة والعلامات",
+    "name": "heart",
+    "file": "assets/webp/117_favorites_heart.webp",
+    "source_svg": "assets/svg/117_favorites_heart.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 118,
+    "category": "favorites",
+    "category_ar": "المفضلة والعلامات",
+    "name": "bookmark_gold",
+    "file": "assets/webp/118_favorites_bookmark_gold.webp",
+    "source_svg": "assets/svg/118_favorites_bookmark_gold.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 119,
+    "category": "favorites",
+    "category_ar": "المفضلة والعلامات",
+    "name": "ribbon",
+    "file": "assets/webp/119_favorites_ribbon.webp",
+    "source_svg": "assets/svg/119_favorites_ribbon.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 120,
+    "category": "favorites",
+    "category_ar": "المفضلة والعلامات",
+    "name": "badge",
+    "file": "assets/webp/120_favorites_badge.webp",
+    "source_svg": "assets/svg/120_favorites_badge.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 121,
+    "category": "favorites",
+    "category_ar": "المفضلة والعلامات",
+    "name": "award",
+    "file": "assets/webp/121_favorites_award.webp",
+    "source_svg": "assets/svg/121_favorites_award.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 122,
+    "category": "favorites",
+    "category_ar": "المفضلة والعلامات",
+    "name": "pin",
+    "file": "assets/webp/122_favorites_pin.webp",
+    "source_svg": "assets/svg/122_favorites_pin.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 123,
+    "category": "favorites",
+    "category_ar": "المفضلة والعلامات",
+    "name": "flag",
+    "file": "assets/webp/123_favorites_flag.webp",
+    "source_svg": "assets/svg/123_favorites_flag.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 124,
+    "category": "favorites",
+    "category_ar": "المفضلة والعلامات",
+    "name": "save",
+    "file": "assets/webp/124_favorites_save.webp",
+    "source_svg": "assets/svg/124_favorites_save.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 125,
+    "category": "favorites",
+    "category_ar": "المفضلة والعلامات",
+    "name": "collection",
+    "file": "assets/webp/125_favorites_collection.webp",
+    "source_svg": "assets/svg/125_favorites_collection.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 126,
+    "category": "favorites",
+    "category_ar": "المفضلة والعلامات",
+    "name": "folder",
+    "file": "assets/webp/126_favorites_folder.webp",
+    "source_svg": "assets/svg/126_favorites_folder.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 127,
+    "category": "favorites",
+    "category_ar": "المفضلة والعلامات",
+    "name": "tag",
+    "file": "assets/webp/127_favorites_tag.webp",
+    "source_svg": "assets/svg/127_favorites_tag.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 128,
+    "category": "favorites",
+    "category_ar": "المفضلة والعلامات",
+    "name": "sparkle",
+    "file": "assets/webp/128_favorites_sparkle.webp",
+    "source_svg": "assets/svg/128_favorites_sparkle.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 129,
+    "category": "favorites",
+    "category_ar": "المفضلة والعلامات",
+    "name": "glow",
+    "file": "assets/webp/129_favorites_glow.webp",
+    "source_svg": "assets/svg/129_favorites_glow.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 130,
+    "category": "favorites",
+    "category_ar": "المفضلة والعلامات",
+    "name": "diamond",
+    "file": "assets/webp/130_favorites_diamond.webp",
+    "source_svg": "assets/svg/130_favorites_diamond.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 131,
+    "category": "favorites",
+    "category_ar": "المفضلة والعلامات",
+    "name": "crown",
+    "file": "assets/webp/131_favorites_crown.webp",
+    "source_svg": "assets/svg/131_favorites_crown.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 132,
+    "category": "favorites",
+    "category_ar": "المفضلة والعلامات",
+    "name": "medal",
+    "file": "assets/webp/132_favorites_medal.webp",
+    "source_svg": "assets/svg/132_favorites_medal.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 133,
+    "category": "favorites",
+    "category_ar": "المفضلة والعلامات",
+    "name": "gift",
+    "file": "assets/webp/133_favorites_gift.webp",
+    "source_svg": "assets/svg/133_favorites_gift.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 134,
+    "category": "time",
+    "category_ar": "الوقت والتذكير",
+    "name": "clock",
+    "file": "assets/webp/134_time_clock.webp",
+    "source_svg": "assets/svg/134_time_clock.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 135,
+    "category": "time",
+    "category_ar": "الوقت والتذكير",
+    "name": "alarm",
+    "file": "assets/webp/135_time_alarm.webp",
+    "source_svg": "assets/svg/135_time_alarm.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 136,
+    "category": "time",
+    "category_ar": "الوقت والتذكير",
+    "name": "bell",
+    "file": "assets/webp/136_time_bell.webp",
+    "source_svg": "assets/svg/136_time_bell.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 137,
+    "category": "time",
+    "category_ar": "الوقت والتذكير",
+    "name": "notification",
+    "file": "assets/webp/137_time_notification.webp",
+    "source_svg": "assets/svg/137_time_notification.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 138,
+    "category": "time",
+    "category_ar": "الوقت والتذكير",
+    "name": "calendar",
+    "file": "assets/webp/138_time_calendar.webp",
+    "source_svg": "assets/svg/138_time_calendar.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 139,
+    "category": "time",
+    "category_ar": "الوقت والتذكير",
+    "name": "today",
+    "file": "assets/webp/139_time_today.webp",
+    "source_svg": "assets/svg/139_time_today.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 140,
+    "category": "time",
+    "category_ar": "الوقت والتذكير",
+    "name": "week",
+    "file": "assets/webp/140_time_week.webp",
+    "source_svg": "assets/svg/140_time_week.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 141,
+    "category": "time",
+    "category_ar": "الوقت والتذكير",
+    "name": "month",
+    "file": "assets/webp/141_time_month.webp",
+    "source_svg": "assets/svg/141_time_month.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 142,
+    "category": "time",
+    "category_ar": "الوقت والتذكير",
+    "name": "hourglass",
+    "file": "assets/webp/142_time_hourglass.webp",
+    "source_svg": "assets/svg/142_time_hourglass.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 143,
+    "category": "time",
+    "category_ar": "الوقت والتذكير",
+    "name": "timer",
+    "file": "assets/webp/143_time_timer.webp",
+    "source_svg": "assets/svg/143_time_timer.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 144,
+    "category": "time",
+    "category_ar": "الوقت والتذكير",
+    "name": "sunrise",
+    "file": "assets/webp/144_time_sunrise.webp",
+    "source_svg": "assets/svg/144_time_sunrise.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 145,
+    "category": "time",
+    "category_ar": "الوقت والتذكير",
+    "name": "sunset",
+    "file": "assets/webp/145_time_sunset.webp",
+    "source_svg": "assets/svg/145_time_sunset.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 146,
+    "category": "time",
+    "category_ar": "الوقت والتذكير",
+    "name": "crescent",
+    "file": "assets/webp/146_time_crescent.webp",
+    "source_svg": "assets/svg/146_time_crescent.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 147,
+    "category": "time",
+    "category_ar": "الوقت والتذكير",
+    "name": "full_moon",
+    "file": "assets/webp/147_time_full_moon.webp",
+    "source_svg": "assets/svg/147_time_full_moon.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 148,
+    "category": "time",
+    "category_ar": "الوقت والتذكير",
+    "name": "new_moon",
+    "file": "assets/webp/148_time_new_moon.webp",
+    "source_svg": "assets/svg/148_time_new_moon.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 149,
+    "category": "time",
+    "category_ar": "الوقت والتذكير",
+    "name": "schedule",
+    "file": "assets/webp/149_time_schedule.webp",
+    "source_svg": "assets/svg/149_time_schedule.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 150,
+    "category": "time",
+    "category_ar": "الوقت والتذكير",
+    "name": "reminder",
+    "file": "assets/webp/150_time_reminder.webp",
+    "source_svg": "assets/svg/150_time_reminder.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 151,
+    "category": "time",
+    "category_ar": "الوقت والتذكير",
+    "name": "checklist",
+    "file": "assets/webp/151_time_checklist.webp",
+    "source_svg": "assets/svg/151_time_checklist.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 152,
+    "category": "time",
+    "category_ar": "الوقت والتذكير",
+    "name": "countdown",
+    "file": "assets/webp/152_time_countdown.webp",
+    "source_svg": "assets/svg/152_time_countdown.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 153,
+    "category": "islamic",
+    "category_ar": "المناسبات والزخارف",
+    "name": "lantern",
+    "file": "assets/webp/153_islamic_lantern.webp",
+    "source_svg": "assets/svg/153_islamic_lantern.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 154,
+    "category": "islamic",
+    "category_ar": "المناسبات والزخارف",
+    "name": "fanous",
+    "file": "assets/webp/154_islamic_fanous.webp",
+    "source_svg": "assets/svg/154_islamic_fanous.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 155,
+    "category": "islamic",
+    "category_ar": "المناسبات والزخارف",
+    "name": "crescent_star",
+    "file": "assets/webp/155_islamic_crescent_star.webp",
+    "source_svg": "assets/svg/155_islamic_crescent_star.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 156,
+    "category": "islamic",
+    "category_ar": "المناسبات والزخارف",
+    "name": "ramadan",
+    "file": "assets/webp/156_islamic_ramadan.webp",
+    "source_svg": "assets/svg/156_islamic_ramadan.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 157,
+    "category": "islamic",
+    "category_ar": "المناسبات والزخارف",
+    "name": "iftar",
+    "file": "assets/webp/157_islamic_iftar.webp",
+    "source_svg": "assets/svg/157_islamic_iftar.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 158,
+    "category": "islamic",
+    "category_ar": "المناسبات والزخارف",
+    "name": "suhoor",
+    "file": "assets/webp/158_islamic_suhoor.webp",
+    "source_svg": "assets/svg/158_islamic_suhoor.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 159,
+    "category": "islamic",
+    "category_ar": "المناسبات والزخارف",
+    "name": "eid",
+    "file": "assets/webp/159_islamic_eid.webp",
+    "source_svg": "assets/svg/159_islamic_eid.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 160,
+    "category": "islamic",
+    "category_ar": "المناسبات والزخارف",
+    "name": "crescent_flower",
+    "file": "assets/webp/160_islamic_crescent_flower.webp",
+    "source_svg": "assets/svg/160_islamic_crescent_flower.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 161,
+    "category": "islamic",
+    "category_ar": "المناسبات والزخارف",
+    "name": "arabesque",
+    "file": "assets/webp/161_islamic_arabesque.webp",
+    "source_svg": "assets/svg/161_islamic_arabesque.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 162,
+    "category": "islamic",
+    "category_ar": "المناسبات والزخارف",
+    "name": "geometric",
+    "file": "assets/webp/162_islamic_geometric.webp",
+    "source_svg": "assets/svg/162_islamic_geometric.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 163,
+    "category": "islamic",
+    "category_ar": "المناسبات والزخارف",
+    "name": "eight_point_star",
+    "file": "assets/webp/163_islamic_eight_point_star.webp",
+    "source_svg": "assets/svg/163_islamic_eight_point_star.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 164,
+    "category": "islamic",
+    "category_ar": "المناسبات والزخارف",
+    "name": "ornament",
+    "file": "assets/webp/164_islamic_ornament.webp",
+    "source_svg": "assets/svg/164_islamic_ornament.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 165,
+    "category": "islamic",
+    "category_ar": "المناسبات والزخارف",
+    "name": "arch",
+    "file": "assets/webp/165_islamic_arch.webp",
+    "source_svg": "assets/svg/165_islamic_arch.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 166,
+    "category": "islamic",
+    "category_ar": "المناسبات والزخارف",
+    "name": "dome",
+    "file": "assets/webp/166_islamic_dome.webp",
+    "source_svg": "assets/svg/166_islamic_dome.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 167,
+    "category": "islamic",
+    "category_ar": "المناسبات والزخارف",
+    "name": "palm",
+    "file": "assets/webp/167_islamic_palm.webp",
+    "source_svg": "assets/svg/167_islamic_palm.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 168,
+    "category": "islamic",
+    "category_ar": "المناسبات والزخارف",
+    "name": "date_fruit",
+    "file": "assets/webp/168_islamic_date_fruit.webp",
+    "source_svg": "assets/svg/168_islamic_date_fruit.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 169,
+    "category": "islamic",
+    "category_ar": "المناسبات والزخارف",
+    "name": "khatem",
+    "file": "assets/webp/169_islamic_khatem.webp",
+    "source_svg": "assets/svg/169_islamic_khatem.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 170,
+    "category": "islamic",
+    "category_ar": "المناسبات والزخارف",
+    "name": "golden_star",
+    "file": "assets/webp/170_islamic_golden_star.webp",
+    "source_svg": "assets/svg/170_islamic_golden_star.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 171,
+    "category": "islamic",
+    "category_ar": "المناسبات والزخارف",
+    "name": "blessing_light",
+    "file": "assets/webp/171_islamic_blessing_light.webp",
+    "source_svg": "assets/svg/171_islamic_blessing_light.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 172,
+    "category": "utility",
+    "category_ar": "الأدوات والمحتوى",
+    "name": "book",
+    "file": "assets/webp/172_utility_book.webp",
+    "source_svg": "assets/svg/172_utility_book.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 173,
+    "category": "utility",
+    "category_ar": "الأدوات والمحتوى",
+    "name": "books",
+    "file": "assets/webp/173_utility_books.webp",
+    "source_svg": "assets/svg/173_utility_books.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 174,
+    "category": "utility",
+    "category_ar": "الأدوات والمحتوى",
+    "name": "note",
+    "file": "assets/webp/174_utility_note.webp",
+    "source_svg": "assets/svg/174_utility_note.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 175,
+    "category": "utility",
+    "category_ar": "الأدوات والمحتوى",
+    "name": "document",
+    "file": "assets/webp/175_utility_document.webp",
+    "source_svg": "assets/svg/175_utility_document.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 176,
+    "category": "utility",
+    "category_ar": "الأدوات والمحتوى",
+    "name": "list",
+    "file": "assets/webp/176_utility_list.webp",
+    "source_svg": "assets/svg/176_utility_list.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 177,
+    "category": "utility",
+    "category_ar": "الأدوات والمحتوى",
+    "name": "checklist",
+    "file": "assets/webp/177_utility_checklist.webp",
+    "source_svg": "assets/svg/177_utility_checklist.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 178,
+    "category": "utility",
+    "category_ar": "الأدوات والمحتوى",
+    "name": "calendar_note",
+    "file": "assets/webp/178_utility_calendar_note.webp",
+    "source_svg": "assets/svg/178_utility_calendar_note.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 179,
+    "category": "utility",
+    "category_ar": "الأدوات والمحتوى",
+    "name": "calculator",
+    "file": "assets/webp/179_utility_calculator.webp",
+    "source_svg": "assets/svg/179_utility_calculator.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 180,
+    "category": "utility",
+    "category_ar": "الأدوات والمحتوى",
+    "name": "compass",
+    "file": "assets/webp/180_utility_compass.webp",
+    "source_svg": "assets/svg/180_utility_compass.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 181,
+    "category": "utility",
+    "category_ar": "الأدوات والمحتوى",
+    "name": "map_pin",
+    "file": "assets/webp/181_utility_map_pin.webp",
+    "source_svg": "assets/svg/181_utility_map_pin.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 182,
+    "category": "utility",
+    "category_ar": "الأدوات والمحتوى",
+    "name": "globe",
+    "file": "assets/webp/182_utility_globe.webp",
+    "source_svg": "assets/svg/182_utility_globe.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 183,
+    "category": "utility",
+    "category_ar": "الأدوات والمحتوى",
+    "name": "language",
+    "file": "assets/webp/183_utility_language.webp",
+    "source_svg": "assets/svg/183_utility_language.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 184,
+    "category": "utility",
+    "category_ar": "الأدوات والمحتوى",
+    "name": "translation",
+    "file": "assets/webp/184_utility_translation.webp",
+    "source_svg": "assets/svg/184_utility_translation.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 185,
+    "category": "utility",
+    "category_ar": "الأدوات والمحتوى",
+    "name": "font",
+    "file": "assets/webp/185_utility_font.webp",
+    "source_svg": "assets/svg/185_utility_font.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 186,
+    "category": "utility",
+    "category_ar": "الأدوات والمحتوى",
+    "name": "text",
+    "file": "assets/webp/186_utility_text.webp",
+    "source_svg": "assets/svg/186_utility_text.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 187,
+    "category": "utility",
+    "category_ar": "الأدوات والمحتوى",
+    "name": "share_card",
+    "file": "assets/webp/187_utility_share_card.webp",
+    "source_svg": "assets/svg/187_utility_share_card.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 188,
+    "category": "utility",
+    "category_ar": "الأدوات والمحتوى",
+    "name": "message",
+    "file": "assets/webp/188_utility_message.webp",
+    "source_svg": "assets/svg/188_utility_message.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 189,
+    "category": "utility",
+    "category_ar": "الأدوات والمحتوى",
+    "name": "support",
+    "file": "assets/webp/189_utility_support.webp",
+    "source_svg": "assets/svg/189_utility_support.svg",
+    "suggested_emoji": "✨"
+  },
+  {
+    "index": 190,
+    "category": "utility",
+    "category_ar": "الأدوات والمحتوى",
+    "name": "shield",
+    "file": "assets/webp/190_utility_shield.webp",
+    "source_svg": "assets/svg/190_utility_shield.svg",
+    "suggested_emoji": "✨"
+  }
+]
